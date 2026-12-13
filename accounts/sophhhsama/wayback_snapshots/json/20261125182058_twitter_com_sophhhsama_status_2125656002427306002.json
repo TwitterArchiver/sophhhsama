@@ -1,0 +1,191 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1223415775278428160",
+    "conversation_id": "2125656002427306002",
+    "created_at": "2026-11-25T18:20:58.000Z",
+    "display_text_range": [
+      0,
+      72
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T19:20:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125656002427306002"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/sophhhsama/sta…",
+          "end": 96,
+          "expanded_url": "https://twitter.com/sophhhsama/status/2125180486733754857",
+          "start": 73,
+          "url": "https://t.co/ih88odJfcN"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125656002427306002",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125180486733754857",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "想回到柜里面了\nhrt能继续就继续 头发一点也不会剪\n从现在开始回到boymode\n就怪自己没有收入要寄人篱下吧\n他们都觉得我恶心\n只能收一下了 https://t.co/ih88odJfcN"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1223415775278428160",
+        "conversation_id": "2125656002427306002",
+        "created_at": "2026-11-25T18:20:58.000Z",
+        "display_text_range": [
+          0,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T19:20:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125656002427306002"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/sophhhsama/sta…",
+              "end": 96,
+              "expanded_url": "https://twitter.com/sophhhsama/status/2125180486733754857",
+              "start": 73,
+              "url": "https://t.co/ih88odJfcN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125656002427306002",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125180486733754857",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "想回到柜里面了\nhrt能继续就继续 头发一点也不会剪\n从现在开始回到boymode\n就怪自己没有收入要寄人篱下吧\n他们都觉得我恶心\n只能收一下了 https://t.co/ih88odJfcN"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1223415775278428160",
+        "conversation_id": "2125180486733754857",
+        "created_at": "2026-11-24T10:51:26.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T11:51:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125180486733754857"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125180486733754857",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 618,
+          "like_count": 17,
+          "quote_count": 1,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "家里人又发疯了 看不懂\n躲在房间里"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-02-01T01:20:42.000Z",
+        "description": "07 🏳️‍⚧️ she/her\n可以叫我小猫\n小号 @sophhhsama2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 39,
+                "start": 27,
+                "username": "sophhhsama2"
+              }
+            ]
+          }
+        },
+        "id": "1223415775278428160",
+        "is_identity_verified": false,
+        "location": "喵星",
+        "most_recent_tweet_id": "2125656002427306002",
+        "name": "ニャンコ",
+        "pinned_tweet_id": "2061010761254641719",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1223415775278428160/1777204060",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114386492399267840/ctblXbz8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 964,
+          "following_count": 577,
+          "like_count": 40779,
+          "listed_count": 1,
+          "media_count": 404,
+          "tweet_count": 4149
+        },
+        "url": "",
+        "username": "sophhhsama",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

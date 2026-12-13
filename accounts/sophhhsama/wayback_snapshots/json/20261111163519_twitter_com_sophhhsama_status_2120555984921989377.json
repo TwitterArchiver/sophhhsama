@@ -1,0 +1,181 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120555979389440000"
+      ]
+    },
+    "author_id": "1223415775278428160",
+    "conversation_id": "2120555984921989377",
+    "created_at": "2026-11-11T16:35:19.000Z",
+    "display_text_range": [
+      0,
+      57
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T17:35:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120555984921989377"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/buaQ1EZlg4",
+          "end": 81,
+          "expanded_url": "https://x.com/sophhhsama/status/2120555984921989377/photo/1",
+          "media_key": "3_2120555979389440000",
+          "start": 58,
+          "url": "https://t.co/buaQ1EZlg4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120555984921989377",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2120555979389440000"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "女孩\n怎么心里沉沉的呀\n在蓝调的世界里 想要让自己多找点色彩呀\n为什么\n蓝色看久了\n就觉得 自己也变成世界的颜色了 https://t.co/buaQ1EZlg4"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 634,
+        "media_key": "3_2120555979389440000",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW26bZXWkAA6SmY.jpg",
+        "width": 968
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120555979389440000"
+          ]
+        },
+        "author_id": "1223415775278428160",
+        "conversation_id": "2120555984921989377",
+        "created_at": "2026-11-11T16:35:19.000Z",
+        "display_text_range": [
+          0,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T17:35:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120555984921989377"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/buaQ1EZlg4",
+              "end": 81,
+              "expanded_url": "https://x.com/sophhhsama/status/2120555984921989377/photo/1",
+              "media_key": "3_2120555979389440000",
+              "start": 58,
+              "url": "https://t.co/buaQ1EZlg4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120555984921989377",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120555979389440000"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "女孩\n怎么心里沉沉的呀\n在蓝调的世界里 想要让自己多找点色彩呀\n为什么\n蓝色看久了\n就觉得 自己也变成世界的颜色了 https://t.co/buaQ1EZlg4"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-02-01T01:20:42.000Z",
+        "description": "07 🏳️‍⚧️ mtf\n可以叫我小猫\n小号 @sophhhsama2 \n超级可爱的花花 @YMKxxxxxxxx\n好姐姐@tingxinzhongyu",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 23,
+                "username": "sophhhsama2"
+              },
+              {
+                "end": 57,
+                "start": 45,
+                "username": "YMKxxxxxxxx"
+              },
+              {
+                "end": 76,
+                "start": 61,
+                "username": "tingxinzhongyu"
+              }
+            ]
+          }
+        },
+        "id": "1223415775278428160",
+        "is_identity_verified": false,
+        "location": "喵星",
+        "most_recent_tweet_id": "2120555984921989377",
+        "name": "ニャンコ",
+        "pinned_tweet_id": "2061010761254641719",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1223415775278428160/1777204060",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114386492399267840/ctblXbz8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 957,
+          "following_count": 569,
+          "like_count": 39255,
+          "listed_count": 1,
+          "media_count": 401,
+          "tweet_count": 4091
+        },
+        "url": "",
+        "username": "sophhhsama",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,305 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1223415775278428160",
+    "conversation_id": "2113230830021800018",
+    "created_at": "2026-10-22T16:20:46.000Z",
+    "display_text_range": [
+      9,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T17:20:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113304564233556096"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1227490130216095744",
+          "start": 0,
+          "username": "WN_Lulu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113304564233556096",
+    "in_reply_to_user_id": "1227490130216095744",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113230830021800018",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@WN_Lulu 好厉害哇🥺 用的是什么咖啡机诶👉🏻👈🏻"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2113230814410608640",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVO0OrVakAAzfGY.jpg",
+        "width": 2304
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1223415775278428160",
+        "conversation_id": "2113230830021800018",
+        "created_at": "2026-10-22T16:20:46.000Z",
+        "display_text_range": [
+          9,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T17:20:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113304564233556096"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1227490130216095744",
+              "start": 0,
+              "username": "WN_Lulu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113304564233556096",
+        "in_reply_to_user_id": "1227490130216095744",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113230830021800018",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@WN_Lulu 好厉害哇🥺 用的是什么咖啡机诶👉🏻👈🏻"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113230814410608640"
+          ]
+        },
+        "author_id": "1227490130216095744",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2113230830021800018",
+        "created_at": "2026-10-22T11:27:46.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T12:27:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113230830021800018"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/4ZucEDyUnO",
+              "end": 27,
+              "expanded_url": "https://x.com/WN_Lulu/status/2113230830021800018/photo/1",
+              "media_key": "3_2113230814410608640",
+              "start": 4,
+              "url": "https://t.co/4ZucEDyUnO"
+            },
+            {
+              "display_url": "x.com/WN_Lulu/status…",
+              "end": 51,
+              "expanded_url": "https://twitter.com/WN_Lulu/status/2089949635813224782",
+              "start": 28,
+              "url": "https://t.co/fJOYeN4r24"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113230830021800018",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2113230814410608640"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 688,
+          "like_count": 16,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2089949635813224782",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "叉会腰 https://t.co/4ZucEDyUnO https://t.co/fJOYeN4r24"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-02-01T01:20:42.000Z",
+        "description": "07 🏳️‍⚧️ mtf\n可以叫我小猫\n避難垢はこちら @sophhhsama2 \n超级可爱的花花 @YMKxxxxxxxx\n好姐姐 @tingxinzhongyu 好朋友萌@Cheeseduck111 @djzi237149",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 28,
+                "username": "sophhhsama2"
+              },
+              {
+                "end": 62,
+                "start": 50,
+                "username": "YMKxxxxxxxx"
+              },
+              {
+                "end": 82,
+                "start": 67,
+                "username": "tingxinzhongyu"
+              },
+              {
+                "end": 101,
+                "start": 87,
+                "username": "Cheeseduck111"
+              },
+              {
+                "end": 113,
+                "start": 102,
+                "username": "djzi237149"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sophhh35957",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sophhh35957",
+                "start": 0,
+                "url": "https://t.co/IVCvu9866k"
+              }
+            ]
+          }
+        },
+        "id": "1223415775278428160",
+        "is_identity_verified": false,
+        "location": "喵星",
+        "most_recent_tweet_id": "2113304564233556096",
+        "name": "ニャンコ",
+        "pinned_tweet_id": "2061010761254641719",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1223415775278428160/1777204060",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053204084505673730/deX_uL2L_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 948,
+          "following_count": 550,
+          "like_count": 36061,
+          "listed_count": 1,
+          "media_count": 398,
+          "tweet_count": 3977
+        },
+        "url": "https://t.co/IVCvu9866k",
+        "username": "sophhhsama",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-02-12T07:10:36.000Z",
+        "description": "好色 贪财 不可爱‖化妆师（接男娘变装看置顶）\n\n男的",
+        "id": "1227490130216095744",
+        "is_identity_verified": false,
+        "location": "Shenzhen, China",
+        "most_recent_tweet_id": "2113288164425285771",
+        "name": "鹿鹿 つ♡⊂",
+        "pinned_tweet_id": "1976899521545486830",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1227490130216095744/1630466883",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1818973567914303488/LXFa2Iuv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 30819,
+          "following_count": 428,
+          "like_count": 16384,
+          "listed_count": 128,
+          "media_count": 2413,
+          "tweet_count": 34232
+        },
+        "url": "",
+        "username": "WN_Lulu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

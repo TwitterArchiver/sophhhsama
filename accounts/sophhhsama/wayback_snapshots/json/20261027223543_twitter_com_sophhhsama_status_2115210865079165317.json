@@ -1,0 +1,345 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1223415775278428160",
+    "conversation_id": "2115141142530650453",
+    "created_at": "2026-10-27T22:35:43.000Z",
+    "display_text_range": [
+      26,
+      66
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T23:35:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115210865079165317"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1441569879534948363",
+          "start": 0,
+          "username": "ariadotwav"
+        },
+        {
+          "end": 25,
+          "id": "1907031442103943168",
+          "start": 12,
+          "username": "hoshinemu123"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115210865079165317",
+    "in_reply_to_user_id": "1223415775278428160",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115210697004962250",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ariadotwav @hoshinemu123 Oh never mind it wasn’t 411. It’s 八大处（？）"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1223415775278428160",
+        "conversation_id": "2115141142530650453",
+        "created_at": "2026-10-27T22:35:43.000Z",
+        "display_text_range": [
+          26,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T23:35:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115210865079165317"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1441569879534948363",
+              "start": 0,
+              "username": "ariadotwav"
+            },
+            {
+              "end": 25,
+              "id": "1907031442103943168",
+              "start": 12,
+              "username": "hoshinemu123"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115210865079165317",
+        "in_reply_to_user_id": "1223415775278428160",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115210697004962250",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ariadotwav @hoshinemu123 Oh never mind it wasn’t 411. It’s 八大处（？）"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1223415775278428160",
+        "conversation_id": "2115141142530650453",
+        "created_at": "2026-10-27T22:35:03.000Z",
+        "display_text_range": [
+          26,
+          300
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T23:35:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115210697004962250"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1441569879534948363",
+              "start": 0,
+              "username": "ariadotwav"
+            },
+            {
+              "end": 25,
+              "id": "1907031442103943168",
+              "start": 12,
+              "username": "hoshinemu123"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115210697004962250",
+        "in_reply_to_user_id": "1441569879534948363",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {},
+          "text": "That specific hospital (四一一？）that provides this exact surgery would need your parents sign you off (yes your parents must support you), go through some tuff interviews asking you transphobic questions to make sure if you “really wanted” to get this surgery done, in order to qualify. Also applies to most, if not all srs in china, from my understanding. Considering the large majority will not be blessed with supportive parents, they’ll have to do their srs somewhere else like thailand. So it is not rainbows and butterflies there for trans people as well; very discriminatory systematically, also the government inherently do not allow promotion of so.\nUm also the bathroom question is also widely debated in china, and the transphobic rhetoric is just vastly… everywhere."
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115197530837594538",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ariadotwav @hoshinemu123 That specific hospital (四一一？）that provides this exact surgery would need your parents sign you off (yes your parents must support you), go through some tuff interviews asking you transphobic questions to make sure if you “really wanted” to get this surgery done, in order to"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-02-01T01:20:42.000Z",
+        "description": "07 🏳️‍⚧️ mtf\n可以叫我小猫\n避難垢はこちら @sophhhsama2 \n超级可爱的花花 @YMKxxxxxxxx\n好姐姐@tingxinzhongyu 好妹妹@Luna4rzd 好朋友萌@Cheeseduck111 @djzi237149",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 28,
+                "username": "sophhhsama2"
+              },
+              {
+                "end": 62,
+                "start": 50,
+                "username": "YMKxxxxxxxx"
+              },
+              {
+                "end": 81,
+                "start": 66,
+                "username": "tingxinzhongyu"
+              },
+              {
+                "end": 94,
+                "start": 85,
+                "username": "Luna4rzd"
+              },
+              {
+                "end": 113,
+                "start": 99,
+                "username": "Cheeseduck111"
+              },
+              {
+                "end": 125,
+                "start": 114,
+                "username": "djzi237149"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sophhh35957",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sophhh35957",
+                "start": 0,
+                "url": "https://t.co/IVCvu9866k"
+              }
+            ]
+          }
+        },
+        "id": "1223415775278428160",
+        "is_identity_verified": false,
+        "location": "喵星",
+        "most_recent_tweet_id": "2115210865079165317",
+        "name": "ニャンコ",
+        "pinned_tweet_id": "2061010761254641719",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1223415775278428160/1777204060",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114386492399267840/ctblXbz8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 950,
+          "following_count": 556,
+          "like_count": 37128,
+          "listed_count": 1,
+          "media_count": 398,
+          "tweet_count": 4020
+        },
+        "url": "https://t.co/IVCvu9866k",
+        "username": "sophhhsama",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-09-25T01:07:02.000Z",
+        "description": "dysphoric angel, girl that is too green, femme lesbian 🍓🪽 20, canadian https://t.co/DVqPxzsc8H \nbackup : @ariadotflac",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 117,
+                "start": 105,
+                "username": "ariadotflac"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "linktr.ee/ariadotwav",
+                "end": 94,
+                "expanded_url": "https://linktr.ee/ariadotwav",
+                "start": 71,
+                "url": "https://t.co/DVqPxzsc8H"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ko-fi.com/ariadotwav",
+                "end": 23,
+                "expanded_url": "https://ko-fi.com/ariadotwav",
+                "start": 0,
+                "url": "https://t.co/rhvYFZAyqW"
+              }
+            ]
+          }
+        },
+        "id": "1441569879534948363",
+        "is_identity_verified": false,
+        "location": "she      |      Support Me →",
+        "most_recent_tweet_id": "2115201734247326095",
+        "name": "aria ⚢",
+        "pinned_tweet_id": "2107725590539260190",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1441569879534948363/1776225978",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114261087205855232/_ILrDuly_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 19068,
+          "following_count": 306,
+          "like_count": 40038,
+          "listed_count": 64,
+          "media_count": 2059,
+          "tweet_count": 15864
+        },
+        "url": "https://t.co/rhvYFZAyqW",
+        "username": "ariadotwav",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-01T11:25:12.000Z",
+        "description": "梦想是成为女侠客。\n“我曾淋我来时雪，亦将长歌去时晖……”\n星眠的生活号，不定期推音乐＆美术作品。可以问我虚拟歌姬与音乐制作相关的事情，这方面我了解的比较多。古风狂热爱好者，音乐策划&末流词作，汉服袍子。茶啊冲居士。没更新推文是因为我现实里活得很好。\n头像画师：飞鸟壹号机；主页头图：Z6",
+        "id": "1907031442103943168",
+        "is_identity_verified": false,
+        "location": "修仙界",
+        "most_recent_tweet_id": "2115168110521282670",
+        "name": "星眠子",
+        "pinned_tweet_id": "2114787626456944795",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1907031442103943168/1744992762",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1907031660929118208/sNlrsVC3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5807,
+          "following_count": 3383,
+          "like_count": 5400,
+          "listed_count": 9,
+          "media_count": 1135,
+          "tweet_count": 12378
+        },
+        "url": "",
+        "username": "hoshinemu123",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,317 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1223415775278428160",
+    "conversation_id": "1980826708510142737",
+    "created_at": "2026-10-13T03:30:20.000Z",
+    "display_text_range": [
+      10,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T04:30:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109849187646873889"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "969792777658781696",
+          "start": 0,
+          "username": "Kurin0u0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109849187646873889",
+    "in_reply_to_user_id": "969792777658781696",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1980826708510142737",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Kurin0u0 澳洲看这个这么快的嘛😭 羡慕哇"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1438,
+        "media_key": "3_1980826699869597696",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/G31PY39WMAA7_vS.jpg",
+        "width": 1458
+      },
+      {
+        "height": 1277,
+        "media_key": "3_1980826699915784192",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/G31PY4IW8AA1arG.jpg",
+        "width": 1206
+      },
+      {
+        "height": 2019,
+        "media_key": "3_1980826699819323392",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/G31PY3xXEAAf4Qp.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1223415775278428160",
+        "conversation_id": "1980826708510142737",
+        "created_at": "2026-10-13T03:30:20.000Z",
+        "display_text_range": [
+          10,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T04:30:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109849187646873889"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "969792777658781696",
+              "start": 0,
+              "username": "Kurin0u0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109849187646873889",
+        "in_reply_to_user_id": "969792777658781696",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1980826708510142737",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Kurin0u0 澳洲看这个这么快的嘛😭 羡慕哇"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1980826699869597696",
+            "3_1980826699915784192",
+            "3_1980826699819323392"
+          ]
+        },
+        "author_id": "969792777658781696",
+        "conversation_id": "1980826708510142737",
+        "created_at": "2025-10-22T02:41:03.000Z",
+        "display_text_range": [
+          0,
+          162
+        ],
+        "edit_controls": {
+          "editable_until": "2025-10-22T03:41:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "1980826708510142737"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/GWLkrTbYl0",
+              "end": 186,
+              "expanded_url": "https://x.com/Kurin0u0/status/1980826708510142737/photo/1",
+              "media_key": "3_1980826699869597696",
+              "start": 163,
+              "url": "https://t.co/GWLkrTbYl0"
+            },
+            {
+              "display_url": "pic.x.com/GWLkrTbYl0",
+              "end": 186,
+              "expanded_url": "https://x.com/Kurin0u0/status/1980826708510142737/photo/1",
+              "media_key": "3_1980826699915784192",
+              "start": 163,
+              "url": "https://t.co/GWLkrTbYl0"
+            },
+            {
+              "display_url": "pic.x.com/GWLkrTbYl0",
+              "end": 186,
+              "expanded_url": "https://x.com/Kurin0u0/status/1980826708510142737/photo/1",
+              "media_key": "3_1980826699819323392",
+              "start": 163,
+              "url": "https://t.co/GWLkrTbYl0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1980826708510142737",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_1980826699869597696"
+          },
+          {
+            "media_key": "3_1980826699915784192"
+          },
+          {
+            "media_key": "3_1980826699819323392"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2896,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "悉尼HRT🏳️‍⚧️攻略 (1/n)\n找的Dr Caran Cheung, 不知道算不算被gatekeeping了, 让我复诊换讲mandarin的医生:(\n\n个人情况：当日穿搭中性风(类似三角初华的常服)，头发过脸颊(药娘头hhhh)，未化妆，说伪声，有垫胸，带配饰，之前无rle，没私自吃过糖\n\n特别事项和流程见图/后文 https://t.co/GWLkrTbYl0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-02-01T01:20:42.000Z",
+        "description": "07 🏳️‍⚧️ mtf\n可以叫我小猫\n避難垢はこちら @sophhhsama2 \n超级可爱的花花 @YMKxxxxxxxx\n好姐姐 @tingxinzhongyu 好朋友萌@Cheeseduck111 @djzi237149",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 28,
+                "username": "sophhhsama2"
+              },
+              {
+                "end": 62,
+                "start": 50,
+                "username": "YMKxxxxxxxx"
+              },
+              {
+                "end": 82,
+                "start": 67,
+                "username": "tingxinzhongyu"
+              },
+              {
+                "end": 101,
+                "start": 87,
+                "username": "Cheeseduck111"
+              },
+              {
+                "end": 113,
+                "start": 102,
+                "username": "djzi237149"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sophhh35957",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sophhh35957",
+                "start": 0,
+                "url": "https://t.co/IVCvu9866k"
+              }
+            ]
+          }
+        },
+        "id": "1223415775278428160",
+        "is_identity_verified": false,
+        "location": "喵星",
+        "most_recent_tweet_id": "2109849187646873889",
+        "name": "ニャンコ",
+        "pinned_tweet_id": "2061010761254641719",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1223415775278428160/1777204060",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053204084505673730/deX_uL2L_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 940,
+          "following_count": 531,
+          "like_count": 34507,
+          "listed_count": 1,
+          "media_count": 395,
+          "tweet_count": 3895
+        },
+        "url": "https://t.co/IVCvu9866k",
+        "username": "sophhhsama",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-03-03T04:33:10.000Z",
+        "description": "MtF🏳️‍⚧️｜she/her｜母语中文, English ok, 私の日本語は苦手です, HRT:03.11.2025",
+        "id": "969792777658781696",
+        "is_identity_verified": false,
+        "location": "Sydney, New South Wales",
+        "most_recent_tweet_id": "2109823932690026872",
+        "name": "软糯狐狐",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/969792777658781696/1780796773",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2066495471636606976/nWugzmC9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 62,
+          "following_count": 48,
+          "like_count": 27,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 54
+        },
+        "url": "",
+        "username": "Kurin0u0",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

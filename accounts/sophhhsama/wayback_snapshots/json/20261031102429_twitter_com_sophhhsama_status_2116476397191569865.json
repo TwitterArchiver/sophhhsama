@@ -1,0 +1,324 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1223415775278428160",
+    "conversation_id": "2116338642494861478",
+    "created_at": "2026-10-31T10:24:29.000Z",
+    "display_text_range": [
+      15,
+      70
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T11:24:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116476397191569865"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1693260630327717890",
+          "start": 0,
+          "username": "rneninaveneno"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116476397191569865",
+    "in_reply_to_user_id": "1693260630327717890",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116338642494861478",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@rneninaveneno I swear your hair didn’t grow to that length in 1 year🥺"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1456,
+        "media_key": "3_2116338621049421825",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV6-w1QXQAEPGwQ.jpg",
+        "width": 828
+      },
+      {
+        "duration_ms": 11733,
+        "height": 1280,
+        "media_key": "13_2116338621049409536",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2116338621049409536/img/cUK6qT5btRjoNkzm.jpg",
+        "public_metrics": {
+          "view_count": 22244
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116338621049409536/vid/avc1/320x568/Q-iklTAAp5mURGc_.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116338621049409536/vid/avc1/480x852/HsdZQe3m5n-Dmbyl.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116338621049409536/vid/avc1/720x1280/Yfvkd-JmBX5G2vuu.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2116338621049409536/pl/PDeTUDsWA4b41C3A.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1223415775278428160",
+        "conversation_id": "2116338642494861478",
+        "created_at": "2026-10-31T10:24:29.000Z",
+        "display_text_range": [
+          15,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T11:24:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116476397191569865"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1693260630327717890",
+              "start": 0,
+              "username": "rneninaveneno"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116476397191569865",
+        "in_reply_to_user_id": "1693260630327717890",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116338642494861478",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@rneninaveneno I swear your hair didn’t grow to that length in 1 year🥺"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116338621049421825",
+            "13_2116338621049409536"
+          ]
+        },
+        "author_id": "1693260630327717890",
+        "conversation_id": "2116338642494861478",
+        "created_at": "2026-10-31T01:17:06.000Z",
+        "display_text_range": [
+          0,
+          86
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T02:17:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116338642494861478"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/TB0KurZQNX",
+              "end": 110,
+              "expanded_url": "https://x.com/rneninaveneno/status/2116338642494861478/video/1",
+              "media_key": "3_2116338621049421825",
+              "start": 87,
+              "url": "https://t.co/TB0KurZQNX"
+            },
+            {
+              "display_url": "pic.x.com/TB0KurZQNX",
+              "end": 110,
+              "expanded_url": "https://x.com/rneninaveneno/status/2116338642494861478/video/1",
+              "media_key": "13_2116338621049409536",
+              "start": 87,
+              "url": "https://t.co/TB0KurZQNX"
+            },
+            {
+              "display_url": "x.com/Q29uZnVzZWQgZW…",
+              "end": 134,
+              "expanded_url": "https://twitter.com/Q29uZnVzZWQgZWd/status/2116155522634187087",
+              "start": 111,
+              "url": "https://t.co/tv97yFtCjO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116338642494861478",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "3_2116338621049421825"
+          },
+          {
+            "media_key": "13_2116338621049409536"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 256,
+          "impression_count": 42380,
+          "like_count": 1756,
+          "quote_count": 10,
+          "reply_count": 44,
+          "retweet_count": 42
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116155522634187087",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "so comecei a hormonizar ano passado, entao 1 ano de progresso(?) nao caiam nessa !!!!! https://t.co/TB0KurZQNX https://t.co/tv97yFtCjO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-02-01T01:20:42.000Z",
+        "description": "07 🏳️‍⚧️ mtf\n可以叫我小猫\n小号 @sophhhsama2 \n超级可爱的花花 @YMKxxxxxxxx\n好姐姐@tingxinzhongyu",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 23,
+                "username": "sophhhsama2"
+              },
+              {
+                "end": 57,
+                "start": 45,
+                "username": "YMKxxxxxxxx"
+              },
+              {
+                "end": 76,
+                "start": 61,
+                "username": "tingxinzhongyu"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sophhh35957",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sophhh35957",
+                "start": 0,
+                "url": "https://t.co/IVCvu9866k"
+              }
+            ]
+          }
+        },
+        "id": "1223415775278428160",
+        "is_identity_verified": false,
+        "location": "喵星",
+        "most_recent_tweet_id": "2116476397191569865",
+        "name": "ニャンコ",
+        "pinned_tweet_id": "2061010761254641719",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1223415775278428160/1777204060",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114386492399267840/ctblXbz8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 955,
+          "following_count": 556,
+          "like_count": 37444,
+          "listed_count": 1,
+          "media_count": 398,
+          "tweet_count": 4025
+        },
+        "url": "https://t.co/IVCvu9866k",
+        "username": "sophhhsama",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-20T13:56:44.000Z",
+        "description": "te fiz olhar :)",
+        "id": "1693260630327717890",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116469364920664361",
+        "name": "diferentona",
+        "pinned_tweet_id": "2094950868894290121",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1693260630327717890/1763249710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2068926239306330112/nreXfV4L_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 104,
+          "following_count": 16,
+          "like_count": 68029,
+          "listed_count": 1,
+          "media_count": 59,
+          "tweet_count": 2099
+        },
+        "url": "",
+        "username": "rneninaveneno",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

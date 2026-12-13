@@ -1,0 +1,330 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1223415775278428160",
+    "conversation_id": "2052016871503712660",
+    "created_at": "2026-11-14T18:58:20.000Z",
+    "display_text_range": [
+      39,
+      56
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T19:58:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121679140269314482"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2112056419679891456",
+          "start": 0,
+          "username": "gunmu0721"
+        },
+        {
+          "end": 23,
+          "id": "1797120101419999232",
+          "start": 11,
+          "username": "YMKxxxxxxxx"
+        },
+        {
+          "end": 38,
+          "id": "1896510089609297920",
+          "start": 24,
+          "username": "Cheeseduck111"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121679140269314482",
+    "in_reply_to_user_id": "2112056419679891456",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121652003722194981",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@gunmu0721 @YMKxxxxxxxx @Cheeseduck111 EEn的话7天哦 14天的话太久了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1223415775278428160",
+        "conversation_id": "2052016871503712660",
+        "created_at": "2026-11-14T18:58:20.000Z",
+        "display_text_range": [
+          39,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T19:58:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121679140269314482"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2112056419679891456",
+              "start": 0,
+              "username": "gunmu0721"
+            },
+            {
+              "end": 23,
+              "id": "1797120101419999232",
+              "start": 11,
+              "username": "YMKxxxxxxxx"
+            },
+            {
+              "end": 38,
+              "id": "1896510089609297920",
+              "start": 24,
+              "username": "Cheeseduck111"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121679140269314482",
+        "in_reply_to_user_id": "2112056419679891456",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121652003722194981",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@gunmu0721 @YMKxxxxxxxx @Cheeseduck111 EEn的话7天哦 14天的话太久了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2112056419679891456",
+        "conversation_id": "2052016871503712660",
+        "created_at": "2026-11-14T17:10:30.000Z",
+        "display_text_range": [
+          40,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T18:10:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121652003722194981"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1223415775278428160",
+              "start": 0,
+              "username": "sophhhsama"
+            },
+            {
+              "end": 24,
+              "id": "1797120101419999232",
+              "start": 12,
+              "username": "YMKxxxxxxxx"
+            },
+            {
+              "end": 39,
+              "id": "1896510089609297920",
+              "start": 25,
+              "username": "Cheeseduck111"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121652003722194981",
+        "in_reply_to_user_id": "1223415775278428160",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2052016871503712660",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sophhhsama @YMKxxxxxxxx @Cheeseduck111 请教一下你是7天1次还是14天一次呢"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-02-01T01:20:42.000Z",
+        "description": "07 🏳️‍⚧️ \n可以叫我小猫\n小号 @sophhhsama2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 32,
+                "start": 20,
+                "username": "sophhhsama2"
+              }
+            ]
+          }
+        },
+        "id": "1223415775278428160",
+        "is_identity_verified": false,
+        "location": "喵星",
+        "most_recent_tweet_id": "2121679140269314482",
+        "name": "ニャンコ",
+        "pinned_tweet_id": "2061010761254641719",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1223415775278428160/1777204060",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114386492399267840/ctblXbz8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 961,
+          "following_count": 571,
+          "like_count": 39719,
+          "listed_count": 1,
+          "media_count": 404,
+          "tweet_count": 4117
+        },
+        "url": "",
+        "username": "sophhhsama",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-19T05:41:56.000Z",
+        "description": "",
+        "id": "2112056419679891456",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121652003722194981",
+        "name": "滚木",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112056914507124736/Lx_LTASQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5,
+          "following_count": 33,
+          "like_count": 52,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 114
+        },
+        "url": "",
+        "username": "gunmu0721",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-02T04:17:04.000Z",
+        "description": "真的好累呀T^T\n梦花  ₊˚⊹  𝒊𝒏𝒇𝒑-𝒂  les  //碎碎念//  linux\n06  san: 66%  超低能量  |  冬眠状态...",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/miniyu157",
+                "end": 23,
+                "expanded_url": "https://github.com/miniyu157",
+                "start": 0,
+                "url": "https://t.co/MBGGysi6Hb"
+              }
+            ]
+          }
+        },
+        "id": "1797120101419999232",
+        "is_identity_verified": false,
+        "location": "本星系群 • 仙女座星系",
+        "most_recent_tweet_id": "2121598723180372347",
+        "name": "twt",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1797120101419999232/1749745222",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2030601786961412096/WH4xCv0P_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1451,
+          "following_count": 783,
+          "like_count": 12319,
+          "listed_count": 1,
+          "media_count": 274,
+          "tweet_count": 2741
+        },
+        "url": "https://t.co/MBGGysi6Hb",
+        "username": "YMKxxxxxxxx",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-03T10:37:05.000Z",
+        "description": "",
+        "id": "1896510089609297920",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116916134897488279",
+        "name": "jimiling 🍥",
+        "pinned_tweet_id": "2034148153981800571",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1896510089609297920/1781691277",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2067189153310375936/fTXZcPwt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 225,
+          "following_count": 123,
+          "like_count": 6736,
+          "listed_count": 0,
+          "media_count": 42,
+          "tweet_count": 1126
+        },
+        "url": "",
+        "username": "Cheeseduck111",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

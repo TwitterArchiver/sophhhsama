@@ -1,0 +1,388 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2108725167505506304"
+      ],
+      "media_source_tweet_id": [
+        "2108725191954321652"
+      ]
+    },
+    "author_id": "1223415775278428160",
+    "conversation_id": "2110076906297012656",
+    "created_at": "2026-10-13T18:35:12.000Z",
+    "display_text_range": [
+      0,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T19:35:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110076906297012656"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1689093764059414530",
+          "start": 3,
+          "username": "daiIysanrio"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/HwC8Q6YzHu",
+          "end": 40,
+          "expanded_url": "https://x.com/padmephilos/status/2108725191954321652/photo/1",
+          "media_key": "16_2108725167505506304",
+          "start": 17,
+          "url": "https://t.co/HwC8Q6YzHu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110076906297012656",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "16_2108725167505506304"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 941
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109694716337918297",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @daiIysanrio: https://t.co/HwC8Q6YzHu"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 498,
+        "media_key": "16_2108725167505506304",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HUOyXgoXgAAMUqT.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HUOyXgoXgAAMUqT.mp4"
+          }
+        ],
+        "width": 498
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2108725167505506304"
+          ],
+          "media_source_tweet_id": [
+            "2108725191954321652"
+          ]
+        },
+        "author_id": "1223415775278428160",
+        "conversation_id": "2110076906297012656",
+        "created_at": "2026-10-13T18:35:12.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T19:35:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110076906297012656"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1689093764059414530",
+              "start": 3,
+              "username": "daiIysanrio"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/HwC8Q6YzHu",
+              "end": 40,
+              "expanded_url": "https://x.com/padmephilos/status/2108725191954321652/photo/1",
+              "media_key": "16_2108725167505506304",
+              "start": 17,
+              "url": "https://t.co/HwC8Q6YzHu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110076906297012656",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "16_2108725167505506304"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 941
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109694716337918297",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @daiIysanrio: https://t.co/HwC8Q6YzHu"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2108725167505506304"
+          ],
+          "media_source_tweet_id": [
+            "2108725191954321652"
+          ]
+        },
+        "author_id": "1689093764059414530",
+        "conversation_id": "2109694716337918297",
+        "created_at": "2026-10-12T17:16:31.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T18:16:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109694716337918297"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/HwC8Q6YzHu",
+              "end": 23,
+              "expanded_url": "https://x.com/padmephilos/status/2108725191954321652/photo/1",
+              "media_key": "16_2108725167505506304",
+              "start": 0,
+              "url": "https://t.co/HwC8Q6YzHu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109694716337918297",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "16_2108725167505506304"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 239,
+          "impression_count": 55460,
+          "like_count": 3683,
+          "quote_count": 61,
+          "reply_count": 2,
+          "retweet_count": 941
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/HwC8Q6YzHu"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2108725167505506304"
+          ]
+        },
+        "author_id": "1846226359514763266",
+        "conversation_id": "2108725191954321652",
+        "created_at": "2026-10-10T01:03:58.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T02:03:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108725191954321652"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/tu38rCIHLs",
+              "end": 23,
+              "expanded_url": "https://x.com/padmephilos/status/2108725191954321652/photo/1",
+              "media_key": "16_2108725167505506304",
+              "start": 0,
+              "url": "https://t.co/tu38rCIHLs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108725191954321652",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "16_2108725167505506304"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 284,
+          "impression_count": 46887,
+          "like_count": 3721,
+          "quote_count": 59,
+          "reply_count": 9,
+          "retweet_count": 1020
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/tu38rCIHLs"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-02-01T01:20:42.000Z",
+        "description": "07 🏳️‍⚧️ mtf\n可以叫我小猫\n避難垢はこちら @sophhhsama2 \n超级可爱的花花 @YMKxxxxxxxx\n好姐姐 @tingxinzhongyu 好朋友萌@Cheeseduck111 @djzi237149",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 28,
+                "username": "sophhhsama2"
+              },
+              {
+                "end": 62,
+                "start": 50,
+                "username": "YMKxxxxxxxx"
+              },
+              {
+                "end": 82,
+                "start": 67,
+                "username": "tingxinzhongyu"
+              },
+              {
+                "end": 101,
+                "start": 87,
+                "username": "Cheeseduck111"
+              },
+              {
+                "end": 113,
+                "start": 102,
+                "username": "djzi237149"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sophhh35957",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sophhh35957",
+                "start": 0,
+                "url": "https://t.co/IVCvu9866k"
+              }
+            ]
+          }
+        },
+        "id": "1223415775278428160",
+        "is_identity_verified": false,
+        "location": "喵星",
+        "most_recent_tweet_id": "2110076906297012656",
+        "name": "ニャンコ",
+        "pinned_tweet_id": "2061010761254641719",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1223415775278428160/1777204060",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053204084505673730/deX_uL2L_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 940,
+          "following_count": 531,
+          "like_count": 34613,
+          "listed_count": 1,
+          "media_count": 395,
+          "tweet_count": 3904
+        },
+        "url": "https://t.co/IVCvu9866k",
+        "username": "sophhhsama",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-09T01:58:35.000Z",
+        "description": "blessing you with daily sanrio 🌷",
+        "id": "1689093764059414530",
+        "is_identity_verified": true,
+        "location": "i dont own any content posted",
+        "most_recent_tweet_id": "2110076722549039187",
+        "name": "daily sanrio ʚ♡ɞ",
+        "pinned_tweet_id": "1883965010810150999",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1689093764059414530/1705507227",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1924688612970393600/QieVDnJO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 103500,
+          "following_count": 940,
+          "like_count": 4789,
+          "listed_count": 181,
+          "media_count": 2719,
+          "tweet_count": 3380
+        },
+        "url": "",
+        "username": "daiIysanrio",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

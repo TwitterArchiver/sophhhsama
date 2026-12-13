@@ -1,0 +1,171 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121642339475009536"
+      ]
+    },
+    "author_id": "1223415775278428160",
+    "conversation_id": "2121642345896738945",
+    "created_at": "2026-11-14T16:32:08.000Z",
+    "display_text_range": [
+      0,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T17:32:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121642345896738945"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/G7WYt4FlnB",
+          "end": 66,
+          "expanded_url": "https://x.com/sophhhsama/status/2121642345896738945/photo/1",
+          "media_key": "3_2121642339475009536",
+          "start": 43,
+          "url": "https://t.co/G7WYt4FlnB"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121642345896738945",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2121642339475009536"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "一下子花好多钱\n到现在我的手还在抖……\n买衣服和谱子 怎么办……\n还没买够呢\n好内疚 https://t.co/G7WYt4FlnB"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1057,
+        "media_key": "3_2121642339475009536",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXGWd4DWMAA42dh.jpg",
+        "width": 1179
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121642339475009536"
+          ]
+        },
+        "author_id": "1223415775278428160",
+        "conversation_id": "2121642345896738945",
+        "created_at": "2026-11-14T16:32:08.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T17:32:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121642345896738945"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/G7WYt4FlnB",
+              "end": 66,
+              "expanded_url": "https://x.com/sophhhsama/status/2121642345896738945/photo/1",
+              "media_key": "3_2121642339475009536",
+              "start": 43,
+              "url": "https://t.co/G7WYt4FlnB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121642345896738945",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121642339475009536"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "一下子花好多钱\n到现在我的手还在抖……\n买衣服和谱子 怎么办……\n还没买够呢\n好内疚 https://t.co/G7WYt4FlnB"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-02-01T01:20:42.000Z",
+        "description": "07 🏳️‍⚧️ \n可以叫我小猫\n小号 @sophhhsama2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 32,
+                "start": 20,
+                "username": "sophhhsama2"
+              }
+            ]
+          }
+        },
+        "id": "1223415775278428160",
+        "is_identity_verified": false,
+        "location": "喵星",
+        "most_recent_tweet_id": "2121642345896738945",
+        "name": "ニャンコ",
+        "pinned_tweet_id": "2061010761254641719",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1223415775278428160/1777204060",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114386492399267840/ctblXbz8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 961,
+          "following_count": 571,
+          "like_count": 39711,
+          "listed_count": 1,
+          "media_count": 403,
+          "tweet_count": 4114
+        },
+        "url": "",
+        "username": "sophhhsama",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

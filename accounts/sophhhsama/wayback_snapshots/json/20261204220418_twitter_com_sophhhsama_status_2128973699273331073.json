@@ -1,0 +1,221 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2128973687621660672"
+      ]
+    },
+    "author_id": "1223415775278428160",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "id": "2128020396809084928",
+          "name": "テスト12月"
+        }
+      }
+    ],
+    "conversation_id": "2128973699273331073",
+    "created_at": "2026-12-04T22:04:18.000Z",
+    "display_text_range": [
+      0,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T23:04:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2128973699273331073"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/TpH47BpObL",
+          "end": 73,
+          "expanded_url": "https://x.com/sophhhsama/status/2128973699273331073/video/1",
+          "media_key": "13_2128973687621660672",
+          "start": 50,
+          "url": "https://t.co/TpH47BpObL"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128973699273331073",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2128973687621660672"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "小猫发现\n要留下来的原因都很单薄\n让人讨厌这里的东西却一大堆\n都是勇敢的人呀\n放手去感受所有感觉吧 https://t.co/TpH47BpObL"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 4260,
+        "height": 480,
+        "media_key": "13_2128973687621660672",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2128973687621660672/img/MlY2xJsixumf7Puv.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128973687621660672/vid/avc1/308x270/QSJjV_dKtf525oNJ.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128973687621660672/vid/avc1/412x360/UBz97hCNDlbR5D6K.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128973687621660672/vid/avc1/550x480/zz6yN4TrtTMJFHN3.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2128973687621660672/pl/Y3VirGTXFZ4sYzZd.m3u8"
+          }
+        ],
+        "width": 550
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2128973687621660672"
+          ]
+        },
+        "author_id": "1223415775278428160",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2128020396809084928",
+              "name": "テスト12月"
+            }
+          }
+        ],
+        "conversation_id": "2128973699273331073",
+        "created_at": "2026-12-04T22:04:18.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T23:04:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128973699273331073"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/TpH47BpObL",
+              "end": 73,
+              "expanded_url": "https://x.com/sophhhsama/status/2128973699273331073/video/1",
+              "media_key": "13_2128973687621660672",
+              "start": 50,
+              "url": "https://t.co/TpH47BpObL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128973699273331073",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2128973687621660672"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "小猫发现\n要留下来的原因都很单薄\n让人讨厌这里的东西却一大堆\n都是勇敢的人呀\n放手去感受所有感觉吧 https://t.co/TpH47BpObL"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-02-01T01:20:42.000Z",
+        "description": "07 🏳️‍⚧️ she/her\n可以叫我小猫\n小号 @sophhhsama2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 39,
+                "start": 27,
+                "username": "sophhhsama2"
+              }
+            ]
+          }
+        },
+        "id": "1223415775278428160",
+        "is_identity_verified": false,
+        "location": "喵星",
+        "most_recent_tweet_id": "2128973699273331073",
+        "name": "ニャンコ",
+        "pinned_tweet_id": "2061010761254641719",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1223415775278428160/1777204060",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114386492399267840/ctblXbz8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 965,
+          "following_count": 586,
+          "like_count": 41821,
+          "listed_count": 1,
+          "media_count": 406,
+          "tweet_count": 4172
+        },
+        "url": "",
+        "username": "sophhhsama",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

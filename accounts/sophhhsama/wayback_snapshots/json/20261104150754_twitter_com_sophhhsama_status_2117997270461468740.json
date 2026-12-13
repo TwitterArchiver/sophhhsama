@@ -1,0 +1,303 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1223415775278428160",
+    "conversation_id": "2117931103055212697",
+    "created_at": "2026-11-04T15:07:54.000Z",
+    "display_text_range": [
+      29,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T16:07:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117997270461468740"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2032516808951902208",
+          "start": 0,
+          "username": "Jeffrey20011221"
+        },
+        {
+          "end": 28,
+          "id": "1541103667486437376",
+          "start": 17,
+          "username": "Zonneeeeee"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117997270461468740",
+    "in_reply_to_user_id": "2032516808951902208",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117938056485601467",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Jeffrey20011221 @Zonneeeeee 啊啊好抽象"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1223415775278428160",
+        "conversation_id": "2117931103055212697",
+        "created_at": "2026-11-04T15:07:54.000Z",
+        "display_text_range": [
+          29,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T16:07:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117997270461468740"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2032516808951902208",
+              "start": 0,
+              "username": "Jeffrey20011221"
+            },
+            {
+              "end": 28,
+              "id": "1541103667486437376",
+              "start": 17,
+              "username": "Zonneeeeee"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117997270461468740",
+        "in_reply_to_user_id": "2032516808951902208",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117938056485601467",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Jeffrey20011221 @Zonneeeeee 啊啊好抽象"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032516808951902208",
+        "conversation_id": "2117931103055212697",
+        "created_at": "2026-11-04T11:12:36.000Z",
+        "display_text_range": [
+          12,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T12:12:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117938056485601467"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1541103667486437376",
+              "start": 0,
+              "username": "Zonneeeeee"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117938056485601467",
+        "in_reply_to_user_id": "1541103667486437376",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 52,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117933026663620784",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Zonneeeeee 👽🛸🫳🐄🌏↪️。🐄🆘，🐶👊👽，👽☠️。🐶🛸🆘🐄↪️🌏\n👽💡🐈‍⬛≈🐄"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-02-01T01:20:42.000Z",
+        "description": "07 🏳️‍⚧️ mtf\n可以叫我小猫\n小号 @sophhhsama2 \n超级可爱的花花 @YMKxxxxxxxx\n好姐姐@tingxinzhongyu",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 23,
+                "username": "sophhhsama2"
+              },
+              {
+                "end": 57,
+                "start": 45,
+                "username": "YMKxxxxxxxx"
+              },
+              {
+                "end": 76,
+                "start": 61,
+                "username": "tingxinzhongyu"
+              }
+            ]
+          }
+        },
+        "id": "1223415775278428160",
+        "is_identity_verified": false,
+        "location": "喵星",
+        "most_recent_tweet_id": "2117997270461468740",
+        "name": "ニャンコ",
+        "pinned_tweet_id": "2061010761254641719",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1223415775278428160/1777204060",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114386492399267840/ctblXbz8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 955,
+          "following_count": 558,
+          "like_count": 37960,
+          "listed_count": 1,
+          "media_count": 399,
+          "tweet_count": 4045
+        },
+        "url": "",
+        "username": "sophhhsama",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-13T18:00:14.000Z",
+        "description": "@Jeff12212001 转生\nMTF 🏳️‍⚧️\n持证含糖/速通大证🫣\nPoly",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 0,
+                "username": "Jeff12212001"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/rheafeng",
+                "end": 23,
+                "expanded_url": "https://ngl.link/rheafeng",
+                "start": 0,
+                "url": "https://t.co/UHHpuDduP5"
+              }
+            ]
+          }
+        },
+        "id": "2032516808951902208",
+        "is_identity_verified": false,
+        "location": "Birmingham, England",
+        "most_recent_tweet_id": "2117960042788114789",
+        "name": "Jeff姐夫 (Rhea)",
+        "pinned_tweet_id": "2053223857318764933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2032516808951902208/1775574040",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052498282249650180/swsCu4G1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1003,
+          "following_count": 938,
+          "like_count": 6176,
+          "listed_count": 4,
+          "media_count": 189,
+          "tweet_count": 1831
+        },
+        "url": "https://t.co/UHHpuDduP5",
+        "username": "Jeffrey20011221",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-06-26T16:58:52.000Z",
+        "description": "🐈‍⬛｜🏳️‍⚧️｜只喜欢我喜欢的人类\n一个疯子、猫品很差、想学魔法、喜欢夕阳…",
+        "id": "1541103667486437376",
+        "is_identity_verified": false,
+        "location": "没有家乡，没有民族，没有祖国，也没有目的地…",
+        "most_recent_tweet_id": "2117992942958961033",
+        "name": "晩💫",
+        "pinned_tweet_id": "2109877653348245987",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1541103667486437376/1791891508",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109877620854923264/lmIIag2N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 320,
+          "following_count": 198,
+          "like_count": 9389,
+          "listed_count": 2,
+          "media_count": 310,
+          "tweet_count": 3405
+        },
+        "url": "",
+        "username": "Zonneeeeee",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

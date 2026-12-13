@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1223415775278428160",
+    "conversation_id": "2123944109421601008",
+    "created_at": "2026-11-21T16:45:07.000Z",
+    "display_text_range": [
+      12,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T17:45:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124182329824604485"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1541103667486437376",
+          "start": 0,
+          "username": "Zonneeeeee"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124182329824604485",
+    "in_reply_to_user_id": "1541103667486437376",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123944109421601008",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Zonneeeeee 抱🐈‍⬛"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1223415775278428160",
+        "conversation_id": "2123944109421601008",
+        "created_at": "2026-11-21T16:45:07.000Z",
+        "display_text_range": [
+          12,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T17:45:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124182329824604485"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1541103667486437376",
+              "start": 0,
+              "username": "Zonneeeeee"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124182329824604485",
+        "in_reply_to_user_id": "1541103667486437376",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123944109421601008",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Zonneeeeee 抱🐈‍⬛"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1541103667486437376",
+        "conversation_id": "2123944109421601008",
+        "created_at": "2026-11-21T00:58:31.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T01:58:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123944109421601008"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/miqiumrcl/stat…",
+              "end": 26,
+              "expanded_url": "https://twitter.com/miqiumrcl/status/2123895660730527764",
+              "start": 3,
+              "url": "https://t.co/4I3YoDBV63"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123944109421601008",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 416,
+          "like_count": 17,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123895660730527764",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "抱我 https://t.co/4I3YoDBV63"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-02-01T01:20:42.000Z",
+        "description": "07 🏳️‍⚧️ she/her\n可以叫我小猫\n小号 @sophhhsama2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 39,
+                "start": 27,
+                "username": "sophhhsama2"
+              }
+            ]
+          }
+        },
+        "id": "1223415775278428160",
+        "is_identity_verified": false,
+        "location": "喵星",
+        "most_recent_tweet_id": "2124182329824604485",
+        "name": "ニャンコ",
+        "pinned_tweet_id": "2061010761254641719",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1223415775278428160/1777204060",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114386492399267840/ctblXbz8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 959,
+          "following_count": 571,
+          "like_count": 40279,
+          "listed_count": 1,
+          "media_count": 404,
+          "tweet_count": 4136
+        },
+        "url": "",
+        "username": "sophhhsama",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-06-26T16:58:52.000Z",
+        "description": "🐈‍⬛｜Lunatic｜Witch-in-Training\n猫品极差，对大部分人类过敏，谨慎靠近",
+        "id": "1541103667486437376",
+        "is_identity_verified": false,
+        "location": "没有家乡，没有民族，没有祖国，也没有目的地…",
+        "most_recent_tweet_id": "2124164950612717754",
+        "name": "晩💫",
+        "pinned_tweet_id": "2123075655340556454",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1541103667486437376/1791891508",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121108488403460096/MTLQ0T5X_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 410,
+          "following_count": 216,
+          "like_count": 11566,
+          "listed_count": 2,
+          "media_count": 493,
+          "tweet_count": 4167
+        },
+        "url": "",
+        "username": "Zonneeeeee",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

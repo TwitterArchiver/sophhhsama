@@ -1,0 +1,371 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1223415775278428160",
+    "conversation_id": "2122643010970386684",
+    "created_at": "2026-11-17T17:22:39.000Z",
+    "display_text_range": [
+      43,
+      45
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T18:22:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122742222361968792"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1656698832791678976",
+          "start": 0,
+          "username": "yaomeng193773"
+        },
+        {
+          "end": 28,
+          "id": "1813261726391148546",
+          "start": 15,
+          "username": "CuteOmega123"
+        },
+        {
+          "end": 42,
+          "id": "2087038050752970752",
+          "start": 29,
+          "username": "Eemoloveluyi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122742222361968792",
+    "in_reply_to_user_id": "1656698832791678976",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122643010970386684",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yaomeng193773 @CuteOmega123 @Eemoloveluyi 晚安"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1410,
+        "media_key": "3_2122637570299633664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXUfn7yboAAkyoL.jpg",
+        "width": 1080
+      },
+      {
+        "height": 676,
+        "media_key": "3_2122637570328952832",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXUfn75bAAAAhjz.jpg",
+        "width": 675
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1223415775278428160",
+        "conversation_id": "2122643010970386684",
+        "created_at": "2026-11-17T17:22:39.000Z",
+        "display_text_range": [
+          43,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T18:22:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122742222361968792"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1656698832791678976",
+              "start": 0,
+              "username": "yaomeng193773"
+            },
+            {
+              "end": 28,
+              "id": "1813261726391148546",
+              "start": 15,
+              "username": "CuteOmega123"
+            },
+            {
+              "end": 42,
+              "id": "2087038050752970752",
+              "start": 29,
+              "username": "Eemoloveluyi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122742222361968792",
+        "in_reply_to_user_id": "1656698832791678976",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122643010970386684",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yaomeng193773 @CuteOmega123 @Eemoloveluyi 晚安"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122637570299633664",
+            "3_2122637570328952832"
+          ]
+        },
+        "author_id": "1656698832791678976",
+        "conversation_id": "2122643010970386684",
+        "created_at": "2026-11-17T10:48:25.000Z",
+        "display_text_range": [
+          0,
+          152
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T11:26:54.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122637598040764500",
+          "2122643010970386684"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 42,
+              "id": "2087038050752970752",
+              "start": 29,
+              "username": "Eemoloveluyi"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/4uUzdvhp1C",
+              "end": 176,
+              "expanded_url": "https://x.com/yaomeng193773/status/2122643010970386684/photo/1",
+              "media_key": "3_2122637570299633664",
+              "start": 153,
+              "url": "https://t.co/4uUzdvhp1C"
+            },
+            {
+              "display_url": "pic.x.com/4uUzdvhp1C",
+              "end": 176,
+              "expanded_url": "https://x.com/yaomeng193773/status/2122643010970386684/photo/2",
+              "media_key": "3_2122637570328952832",
+              "start": 153,
+              "url": "https://t.co/4uUzdvhp1C"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122643010970386684",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122637570299633664"
+          },
+          {
+            "media_key": "3_2122637570328952832"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 42,
+                "id": "2087038050752970752",
+                "start": 29,
+                "username": "Eemoloveluyi"
+              }
+            ]
+          },
+          "text": "讣 告\n \n我们怀着无比沉痛的心情宣告：云吸猫（推特账号：@Eemoloveluyi），女，2000年3月29日出生，于2026年11月13日不幸离世，年仅26岁。\n \n云吸猫一生真诚善良，重情重义。他曾在与疾病的漫长抗争中坚持求学，于2026年完成学业、取得毕业证。他走得突然，留给亲友无尽的悲痛与思念\n\n兹定于2026年11月17日（星期二）上午11点，在深圳殡仪馆举行告别仪式，恭请亲友届时参加，送他最后一程\n \n谨此讣告\n \n亲友：妖梦\n2026年11月16日"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 10,
+          "impression_count": 21844,
+          "like_count": 139,
+          "quote_count": 0,
+          "reply_count": 41,
+          "retweet_count": 10
+        },
+        "reply_settings": "everyone",
+        "text": "讣 告\n \n我们怀着无比沉痛的心情宣告：云吸猫（推特账号：@Eemoloveluyi），女，2000年3月29日出生，于2026年11月13日不幸离世，年仅26岁。\n \n云吸猫一生真诚善良，重情重义。他曾在与疾病的漫长抗争中坚持求学，于2026年完成学业、取得毕业证。他走得突然，留给亲友无尽的悲痛与思念 https://t.co/4uUzdvhp1C"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-02-01T01:20:42.000Z",
+        "description": "07 🏳️‍⚧️ \n可以叫我小猫\n小号 @sophhhsama2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 32,
+                "start": 20,
+                "username": "sophhhsama2"
+              }
+            ]
+          }
+        },
+        "id": "1223415775278428160",
+        "is_identity_verified": false,
+        "location": "喵星",
+        "most_recent_tweet_id": "2122742222361968792",
+        "name": "ニャンコ",
+        "pinned_tweet_id": "2061010761254641719",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1223415775278428160/1777204060",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114386492399267840/ctblXbz8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 961,
+          "following_count": 572,
+          "like_count": 40005,
+          "listed_count": 1,
+          "media_count": 404,
+          "tweet_count": 4124
+        },
+        "url": "",
+        "username": "sophhhsama",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-05-11T16:32:44.000Z",
+        "description": "跨性别友好\nLanguage ：中文/EN\n健康支持与生活方式陪伴服务\n提供hrt信息协助、情绪支持与健康行程陪伴\n不止于卖糖\n本人qq号：2339965788尽量别推特发私信，有事qq或者电报\ntelegram：https://t.co/Hqhtztf2eP\n女装跨性别交流qq群（🈲️聊🍬）：855954847",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/yaomeng2004",
+                "end": 130,
+                "expanded_url": "https://t.me/yaomeng2004",
+                "start": 107,
+                "url": "https://t.co/Hqhtztf2eP"
+              }
+            ]
+          }
+        },
+        "id": "1656698832791678976",
+        "is_identity_verified": false,
+        "location": "深圳幻想乡",
+        "most_recent_tweet_id": "2122643010970386684",
+        "name": "妖梦🍥（糖商）",
+        "pinned_tweet_id": "2119037350630326447",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1656698832791678976/1707798543",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1757248951730995200/dMoRG9Vp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 541,
+          "following_count": 983,
+          "like_count": 6717,
+          "listed_count": 2,
+          "media_count": 142,
+          "tweet_count": 1907
+        },
+        "url": "",
+        "username": "yaomeng193773",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-16T17:18:11.000Z",
+        "description": "xyn，深柜，大学在读，半个程序员与非专业运维，务实的激进自由主义者，激进的智慧生命形态进化论者，dev-sidecar唯一活跃维护者，BFO无审查聊天服务器创建者，BFO驻dev-sidecar大使，药娘云技术支持，前oier。欢迎同类互fo。164/62；无证含糖；HRT:2026.07.03。自由，独立，进步。",
+        "id": "1813261726391148546",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122685945824620948",
+        "name": "CuteOmega🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2069426260850167864",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1813261726391148546/1791568991",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2083160063359995904/ZLX5KYG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 924,
+          "following_count": 2360,
+          "like_count": 47486,
+          "listed_count": 1,
+          "media_count": 60,
+          "tweet_count": 4018
+        },
+        "url": "",
+        "username": "CuteOmega123",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-11T04:47:40.000Z",
+        "description": "",
+        "id": "2087038050752970752",
+        "is_identity_verified": false,
+        "name": "Eemo",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2087038331670630400/DEboPlk__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 20,
+          "following_count": 30,
+          "like_count": 0,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 0
+        },
+        "url": "",
+        "username": "Eemoloveluyi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

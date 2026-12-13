@@ -1,0 +1,238 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1223415775278428160",
+    "conversation_id": "2121212198358041083",
+    "created_at": "2026-11-13T12:20:27.000Z",
+    "display_text_range": [
+      11,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T13:20:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121216621087752214"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2008390583698812929",
+          "start": 0,
+          "username": "Niniouo__"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121216621087752214",
+    "in_reply_to_user_id": "2008390583698812929",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121212198358041083",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Niniouo__ 陪一根🚬"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1223415775278428160",
+        "conversation_id": "2121212198358041083",
+        "created_at": "2026-11-13T12:20:27.000Z",
+        "display_text_range": [
+          11,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T13:20:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121216621087752214"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2008390583698812929",
+              "start": 0,
+              "username": "Niniouo__"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121216621087752214",
+        "in_reply_to_user_id": "2008390583698812929",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121212198358041083",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Niniouo__ 陪一根🚬"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2008390583698812929",
+        "conversation_id": "2121212198358041083",
+        "created_at": "2026-11-13T12:02:52.000Z",
+        "display_text_range": [
+          0,
+          1
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T13:02:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121212198358041083"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121212198358041083",
+        "lang": "art",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 165,
+          "like_count": 11,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "🚬"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-02-01T01:20:42.000Z",
+        "description": "07 🏳️‍⚧️ 女的\n可以叫我小猫\n小号 @sophhhsama2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "sophhhsama2"
+              }
+            ]
+          }
+        },
+        "id": "1223415775278428160",
+        "is_identity_verified": false,
+        "location": "喵星",
+        "most_recent_tweet_id": "2121216621087752214",
+        "name": "ニャンコ",
+        "pinned_tweet_id": "2061010761254641719",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1223415775278428160/1777204060",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114386492399267840/ctblXbz8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 959,
+          "following_count": 569,
+          "like_count": 39487,
+          "listed_count": 1,
+          "media_count": 402,
+          "tweet_count": 4107
+        },
+        "url": "",
+        "username": "sophhhsama",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-06T04:10:14.000Z",
+        "description": "这个人很懒，什么也没留下- ⩊ - I ♥︎ .....\n防走丢@Ninioo0O_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 42,
+                "start": 32,
+                "username": "Ninioo0O_"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/niniouo__",
+                "end": 23,
+                "expanded_url": "https://ngl.link/niniouo__",
+                "start": 0,
+                "url": "https://t.co/7CHaKI0mjA"
+              }
+            ]
+          }
+        },
+        "id": "2008390583698812929",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121215940428009888",
+        "name": "oooo",
+        "pinned_tweet_id": "2090848083898998882",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2008390583698812929/1783575562",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106560222303330304/uglxmWRN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3336,
+          "following_count": 320,
+          "like_count": 24644,
+          "listed_count": 1,
+          "media_count": 1060,
+          "tweet_count": 9370
+        },
+        "url": "https://t.co/7CHaKI0mjA",
+        "username": "Niniouo__",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1223415775278428160",
+    "conversation_id": "2124971569835659374",
+    "created_at": "2026-11-23T21:01:16.000Z",
+    "display_text_range": [
+      0,
+      55
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T22:01:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124971569835659374"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/mukdengise/sta…",
+          "end": 79,
+          "expanded_url": "https://twitter.com/mukdengise/status/2124895712546853091",
+          "start": 56,
+          "url": "https://t.co/YzBLM1255g"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124971569835659374",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124895712546853091",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "那怎么办还有生存空间吗\n还是要直到不知道多久到自己成为足够好的演员才可以被尊重\n至少现在还不够贴近女性刻板印象 https://t.co/YzBLM1255g"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1223415775278428160",
+        "conversation_id": "2124971569835659374",
+        "created_at": "2026-11-23T21:01:16.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T22:01:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124971569835659374"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/mukdengise/sta…",
+              "end": 79,
+              "expanded_url": "https://twitter.com/mukdengise/status/2124895712546853091",
+              "start": 56,
+              "url": "https://t.co/YzBLM1255g"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124971569835659374",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124895712546853091",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "那怎么办还有生存空间吗\n还是要直到不知道多久到自己成为足够好的演员才可以被尊重\n至少现在还不够贴近女性刻板印象 https://t.co/YzBLM1255g"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1401733664682102786",
+        "conversation_id": "2124895712546853091",
+        "created_at": "2026-11-23T15:59:51.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T16:59:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124895712546853091"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124895712546853091",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 815,
+          "like_count": 36,
+          "quote_count": 2,
+          "reply_count": 3,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "大家不是友跨女，只是友给人第一印象就是个典型女人的跨女。大家不是反女性刻板印象，只是反表演女性刻板印象表演得不够完美的半吊子"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-02-01T01:20:42.000Z",
+        "description": "07 🏳️‍⚧️ she/her\n可以叫我小猫\n小号 @sophhhsama2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 39,
+                "start": 27,
+                "username": "sophhhsama2"
+              }
+            ]
+          }
+        },
+        "id": "1223415775278428160",
+        "is_identity_verified": false,
+        "location": "喵星",
+        "most_recent_tweet_id": "2124971569835659374",
+        "name": "ニャンコ",
+        "pinned_tweet_id": "2061010761254641719",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1223415775278428160/1777204060",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114386492399267840/ctblXbz8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 958,
+          "following_count": 574,
+          "like_count": 40476,
+          "listed_count": 1,
+          "media_count": 404,
+          "tweet_count": 4141
+        },
+        "url": "",
+        "username": "sophhhsama",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-06-07T02:52:13.000Z",
+        "description": "IG: ilhajugvn//人類學在讀//好詭祕：@__Ju___Ju__",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 38,
+                "start": 26,
+                "username": "__Ju___Ju__"
+              }
+            ]
+          }
+        },
+        "id": "1401733664682102786",
+        "is_identity_verified": false,
+        "location": "Nomadizing⋯",
+        "most_recent_tweet_id": "2120181426016629159",
+        "name": "花路探險記",
+        "pinned_tweet_id": "2111866929292116130",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1401733664682102786/1789928334",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2021635233884598273/yaJUaGpq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10203,
+          "following_count": 754,
+          "like_count": 139003,
+          "listed_count": 51,
+          "media_count": 2003,
+          "tweet_count": 26401
+        },
+        "url": "",
+        "username": "mukdengise",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

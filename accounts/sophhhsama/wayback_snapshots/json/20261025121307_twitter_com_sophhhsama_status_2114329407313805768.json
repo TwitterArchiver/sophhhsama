@@ -1,0 +1,335 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1223415775278428160",
+    "conversation_id": "2114232004791394606",
+    "created_at": "2026-10-25T12:13:07.000Z",
+    "display_text_range": [
+      26,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T13:13:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114329407313805768"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2054962114830483456",
+          "start": 0,
+          "username": "PigCCZhu"
+        },
+        {
+          "end": 25,
+          "id": "1489468526826082312",
+          "start": 10,
+          "username": "plastic_kokoro"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114329407313805768",
+    "in_reply_to_user_id": "2054962114830483456",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114232004791394606",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@PigCCZhu @plastic_kokoro 图图… 好看… 偷偷👉🏻👈🏻🥺"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2114231958524039169",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVdCw7yakAEzoqT.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1223415775278428160",
+        "conversation_id": "2114232004791394606",
+        "created_at": "2026-10-25T12:13:07.000Z",
+        "display_text_range": [
+          26,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T13:13:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114329407313805768"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2054962114830483456",
+              "start": 0,
+              "username": "PigCCZhu"
+            },
+            {
+              "end": 25,
+              "id": "1489468526826082312",
+              "start": 10,
+              "username": "plastic_kokoro"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114329407313805768",
+        "in_reply_to_user_id": "2054962114830483456",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114232004791394606",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PigCCZhu @plastic_kokoro 图图… 好看… 偷偷👉🏻👈🏻🥺"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114231958524039169"
+          ]
+        },
+        "author_id": "2054962114830483456",
+        "conversation_id": "2114232004791394606",
+        "created_at": "2026-10-25T05:46:05.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T06:46:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114232004791394606"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1489468526826082312",
+              "start": 0,
+              "username": "plastic_kokoro"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Add8mSRgeY",
+              "end": 43,
+              "expanded_url": "https://x.com/PigCCZhu/status/2114232004791394606/photo/1",
+              "media_key": "3_2114231958524039169",
+              "start": 20,
+              "url": "https://t.co/Add8mSRgeY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114232004791394606",
+        "in_reply_to_user_id": "1489468526826082312",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114231958524039169"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 136,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "@plastic_kokoro 这是你 https://t.co/Add8mSRgeY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-02-01T01:20:42.000Z",
+        "description": "07 🏳️‍⚧️ mtf\n可以叫我小猫\n避難垢はこちら @sophhhsama2 \n超级可爱的花花 @YMKxxxxxxxx\n好姐姐 @tingxinzhongyu 好朋友萌@Cheeseduck111 @djzi237149",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 28,
+                "username": "sophhhsama2"
+              },
+              {
+                "end": 62,
+                "start": 50,
+                "username": "YMKxxxxxxxx"
+              },
+              {
+                "end": 82,
+                "start": 67,
+                "username": "tingxinzhongyu"
+              },
+              {
+                "end": 101,
+                "start": 87,
+                "username": "Cheeseduck111"
+              },
+              {
+                "end": 113,
+                "start": 102,
+                "username": "djzi237149"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sophhh35957",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sophhh35957",
+                "start": 0,
+                "url": "https://t.co/IVCvu9866k"
+              }
+            ]
+          }
+        },
+        "id": "1223415775278428160",
+        "is_identity_verified": false,
+        "location": "喵星",
+        "most_recent_tweet_id": "2114329407313805768",
+        "name": "ニャンコ",
+        "pinned_tweet_id": "2061010761254641719",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1223415775278428160/1777204060",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053204084505673730/deX_uL2L_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 951,
+          "following_count": 556,
+          "like_count": 36645,
+          "listed_count": 1,
+          "media_count": 398,
+          "tweet_count": 4006
+        },
+        "url": "https://t.co/IVCvu9866k",
+        "username": "sophhhsama",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-14T16:29:14.000Z",
+        "description": "Going dark😌",
+        "id": "2054962114830483456",
+        "is_identity_verified": false,
+        "location": "Pignic 猪咖",
+        "most_recent_tweet_id": "2114327829605413274",
+        "name": "朱熙熙🐷战术猪猪",
+        "pinned_tweet_id": "2106818031808872936",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054962114830483456/1782890127",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107838099841818624/jhmFxs-s_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 406,
+          "following_count": 967,
+          "like_count": 24999,
+          "listed_count": 3,
+          "media_count": 591,
+          "tweet_count": 5921
+        },
+        "url": "",
+        "username": "PigCCZhu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-02-04T05:19:13.000Z",
+        "description": "其實這世界上的人和事除了@irisdesombres 我真的不太在乎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 26,
+                "start": 12,
+                "username": "irisdesombres"
+              }
+            ]
+          }
+        },
+        "id": "1489468526826082312",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114313076086595807",
+        "name": "鸦尾小羽",
+        "pinned_tweet_id": "2110453411795898726",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1489468526826082312/1792398893",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113517939223863296/mK2XhRe3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 804,
+          "following_count": 191,
+          "like_count": 20513,
+          "listed_count": 4,
+          "media_count": 629,
+          "tweet_count": 15688
+        },
+        "url": "",
+        "username": "plastic_kokoro",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
